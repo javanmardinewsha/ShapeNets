@@ -1,0 +1,10 @@
+{
+  "notebook": "notebooks\\04_particles.ipynb",
+  "status": "passed",
+  "seconds": 34.81725650001317,
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "source_sha256": "11ac622b9f4a55bf499e60dc8f7f2f2c21bdc032c88b21ec657dce5f2258a4d8",
+  "smoke_steps": "0",
+  "errors": []
+}

@@ -1,0 +1,37 @@
+{
+  "available": [
+    {
+      "path": "checkpoints/pzt_stripe_shapenet.pt",
+      "bytes": 259314,
+      "sha256": "20d7984c8f85077e66bcbe5c20747da0d9f32e926da503f76ffae533c68ff0e5",
+      "origin": "Supplied working Stripe ShapeNet/results/stripe_shapenet.pt",
+      "mode": "frozen supplied model; 640 train/96 validation scenes; 16 epochs",
+      "torch": "2.9.1+cpu"
+    },
+    {
+      "path": "checkpoints/particle_shapenet.pt",
+      "bytes": 947885,
+      "sha256": "eefb15d18a3c00e4c6c06a92a5586ee754d8825b270aba0dd21ff1dc95fa6286",
+      "origin": "New CPU replay of particle_net_CSSAS2.ipynb",
+      "mode": "240 train/16 validation scenes; 30 epochs; selected epoch 30",
+      "torch": "2.9.1+cpu"
+    },
+    {
+      "path": "checkpoints/pzt_phase_lattice.pt",
+      "bytes": 119454,
+      "sha256": "03fc4d657586832f67d0484521dd865c9d5bee2887e01027b117ec81bf94780e",
+      "mode": "18 epochs from synthetic lattices; epoch 17 selected",
+      "torch": "2.15.0+cpu"
+    },
+    {
+      "path": "checkpoints/graphene_topology_cpu.pt",
+      "bytes": 202957,
+      "sha256": "205ad7ca5ae79753644077ee9b9b5849100e878352e7719ec12b3b44904a1306",
+      "mode": "paper-mode CPU checkpoint after five synthetic training stages",
+      "torch": "2.15.0+cpu"
+    }
+  ],
+  "not_supplied": [
+    "Original full-run BFO checkpoints and original numerical map arrays"
+  ]
+}

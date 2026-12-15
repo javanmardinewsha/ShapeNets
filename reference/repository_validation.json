@@ -1,0 +1,35 @@
+{
+  "notebooks": [
+    {
+      "notebook": "00_bfo_verification.ipynb",
+      "code_cells": 3,
+      "sha256": "78f849276f61fa2b590b33cb1ca971ce18d10f227f4ad21bd7952c6d05fcd8ab"
+    },
+    {
+      "notebook": "01_bfo_full.ipynb",
+      "code_cells": 21,
+      "sha256": "abc00c327347785dd885b875e9a0a47aeab4113bb92fae7d8204f5932c1c13c5"
+    },
+    {
+      "notebook": "02_pzt_domains.ipynb",
+      "code_cells": 15,
+      "sha256": "8686e23ac9fdccdf389ca96be4a0e76879d4fd73c3b2783dbafb0e2a858e60db"
+    },
+    {
+      "notebook": "04_particles.ipynb",
+      "code_cells": 4,
+      "sha256": "11ac622b9f4a55bf499e60dc8f7f2f2c21bdc032c88b21ec657dce5f2258a4d8"
+    },
+    {
+      "notebook": "05_pzt_phase.ipynb",
+      "code_cells": 12,
+      "sha256": "f7b8ecda0c123ec55e27429bc6b5a0e32f03483dcac5ce0176d798f2170f2a15"
+    },
+    {
+      "notebook": "Graphene_ShapeNet.ipynb",
+      "code_cells": 28,
+      "sha256": "3baa10fd204c0dae0e6f29c061379e6937b0dd28a87979f59c9e2c2d91f1a504"
+    }
+  ],
+  "verified_checkpoint_hashes": 4
+}

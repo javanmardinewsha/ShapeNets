@@ -1,0 +1,9 @@
+Setting,Executed value
+Optimizer,AdamW; weight decay 10⁻⁵
+Decoder and bank learning rates,0.001 and 0.00025
+Batch size and epoch limit,128 samples; 40 epochs
+Early stopping,Patience 8; minimum validation improvement 10⁻⁵
+Gradient clipping,Global gradient norm at 5
+Random seed,"2026, with disjoint sample-seed ranges for each split"
+Target scaling,Training-set mean and standard deviation; standard deviation floor 0.05 canonical px
+Raw loss weights,2 for local P; 1 for uniform P and P order; 0.5 for A/B order; normalized to mean one

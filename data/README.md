@@ -1,0 +1,1 @@
+Raw contributor data are intentionally excluded. See `docs/DATA_ACCESS.md` and set the documented environment variables. BFO has a public deposit; the other collections need owner-approved access and release terms.

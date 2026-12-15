@@ -1,0 +1,37 @@
+[
+  {
+    "file": "src/paired_archive.py",
+    "source": "Stripe_ShapeNet/paired_archive.py",
+    "sha256": "58259e37759cedf962f4ebeb7aacb2f5f7a33f90e7490fb693ef63c9bb9005e4"
+  },
+  {
+    "file": "src/paired_raster.py",
+    "source": "Stripe_ShapeNet/paired_raster.py",
+    "sha256": "75326a1881fc93c18a2e8a9812d763748864fdb2b617711d4285bb5495fda4f4"
+  },
+  {
+    "file": "src/paired_raster_benchmark.py",
+    "source": "Stripe_ShapeNet/paired_raster_benchmark.py",
+    "sha256": "a698f4a97ff50db6d4d897b1e62282d1b3371d8a4f56a61c2c24cf54c2dde0ed"
+  },
+  {
+    "file": "src/paired_shape_net.py",
+    "source": "Stripe_ShapeNet/paired_shape_net.py",
+    "sha256": "9240374ca209eaf053c4d039ca7d07ee7bc392735b60dc04c20b95d7e24098f3"
+  },
+  {
+    "file": "src/stripe_benchmark.py",
+    "source": "Stripe_ShapeNet/stripe_benchmark.py",
+    "sha256": "534dd96144861173e94461c24812923b057d29d01810f44215f5e60d788ac306"
+  },
+  {
+    "file": "src/stripe_model.py",
+    "source": "Stripe_ShapeNet/stripe_model.py",
+    "sha256": "24d83be40be877e9ba91efa5324138cd591e5bdb81620bbcc38208b2bb2e179b"
+  },
+  {
+    "file": "src/stripe_workflow.py",
+    "source": "Stripe_ShapeNet/stripe_workflow.py",
+    "sha256": "2fd0b7ba56e8d51cbe3cbaddfdb967d24574fba24de42a5aa19213d6a1a3221b"
+  }
+]

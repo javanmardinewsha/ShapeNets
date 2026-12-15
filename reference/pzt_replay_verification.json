@@ -1,0 +1,103 @@
+{
+  "torch": "2.9.1+cpu",
+  "manifest_count": 973,
+  "trainable_parameters": 45607,
+  "frames": [
+    {
+      "alias": "Field A",
+      "review_id": "R0643",
+      "spacing_nm": [
+        15.686274509803923,
+        15.686274509803923
+      ],
+      "amplitude_sha256": "91e3f62cc5336fb5f25296457b3c3b72073929ac1c7acaba554212b7c2d54550",
+      "replay_seconds": 0.6190793999994639,
+      "summary": {
+        "global_fft_angle_deg": null,
+        "global_fft_period_px": null,
+        "domain_count": 3,
+        "tile_count": 13,
+        "wide_tile_count": 0,
+        "resolved_coverage": 0.149658203125,
+        "median_period_px": 12.515791706618447,
+        "median_period_nm": 196.32614441754427,
+        "median_width_px": 7.686430548422679,
+        "median_width_nm": 120.57145958310086,
+        "periodicity": 0.35849074184319185,
+        "triangle_count": 0,
+        "profile_repeatability": 0.25929916859701085,
+        "width_tile_count": 10
+      },
+      "max_absolute_reference_delta": 2.842170943040401e-14
+    },
+    {
+      "alias": "Field B",
+      "review_id": "A0569",
+      "spacing_nm": [
+        4.892367906066537,
+        4.892367906066537
+      ],
+      "amplitude_sha256": "4ef41b4d443089f36e30a8f2db514527610a6b9d24df38e0856a64e0b6346373",
+      "replay_seconds": 4.805022300002747,
+      "summary": {
+        "global_fft_angle_deg": null,
+        "global_fft_period_px": null,
+        "domain_count": 17,
+        "tile_count": 85,
+        "wide_tile_count": 71,
+        "resolved_coverage": 0.1962890625,
+        "median_period_px": 47.8231777639009,
+        "median_period_nm": 233.9685800582236,
+        "median_width_px": 19.900734743219818,
+        "median_width_nm": 97.3617159648719,
+        "periodicity": 0.38880342380163824,
+        "triangle_count": 12,
+        "profile_repeatability": 0.3103656903535701,
+        "width_tile_count": 85
+      },
+      "max_absolute_reference_delta": 0.0
+    },
+    {
+      "alias": "Field C",
+      "review_id": "R0023",
+      "spacing_nm": [
+        15.686274509803923,
+        15.686274509803923
+      ],
+      "amplitude_sha256": "6def0a6a14a69ae756f36c5d31acd3eacc148d786c175aa0ea95c341e5dcaeb0",
+      "replay_seconds": 1.1435810000002675,
+      "summary": {
+        "global_fft_angle_deg": 39.55097594457513,
+        "global_fft_period_px": 18.18783569761802,
+        "domain_count": 1,
+        "tile_count": 43,
+        "wide_tile_count": 0,
+        "resolved_coverage": 0.44384765625,
+        "median_period_px": 18.908511984865626,
+        "median_period_nm": 296.60410956651964,
+        "median_width_px": 7.75906587978452,
+        "median_width_nm": 121.71083732995325,
+        "periodicity": 0.5572660733061355,
+        "triangle_count": 2,
+        "profile_repeatability": 0.4785307178682737,
+        "width_tile_count": 43
+      },
+      "max_absolute_reference_delta": 5.684341886080802e-14
+    }
+  ],
+  "stripe_controls": {
+    "scenes": 72,
+    "aperiodic_false_detections": 0,
+    "median_errors": {
+      "angle_error": 0.00988976728203994,
+      "period_error": 0.0029353732276335975,
+      "width_error": 0.023648048922194853
+    }
+  },
+  "synthetic_triangles": {
+    "tp": 31,
+    "fp": 7,
+    "fn": 17,
+    "scenes": 96
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "notebook": "notebooks\\00_bfo_verification.ipynb",
+  "status": "passed",
+  "seconds": 19.139742400002433,
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "source_sha256": "78f849276f61fa2b590b33cb1ca971ce18d10f227f4ad21bd7952c6d05fcd8ab",
+  "smoke_steps": "0",
+  "errors": []
+}

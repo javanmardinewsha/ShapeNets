@@ -1,0 +1,36 @@
+{
+  "source": "https://zenodo.org/records/4885132/files/graphene_imgstacks_dict.npy?download=1",
+  "md5": "0e3b583609f16feeb6154878620f220e",
+  "versions": {
+    "torch": "2.15.0+cpu",
+    "numpy": "2.4.0",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "PIL": "12.0.0",
+    "matplotlib": "3.10.8",
+    "python": "3.13.7"
+  },
+  "quick": false,
+  "cuda_training": false,
+  "frames": 670,
+  "maps": false,
+  "movie": false,
+  "model_sha256": "205ad7ca5ae79753644077ee9b9b5849100e878352e7719ec12b3b44904a1306",
+  "modules": {
+    "decode.py": "78f80a54c8453fb4b8f5c96c75372042fa0876ee6779448ab3a904bbbe87c39f",
+    "experiment.py": "3fb51fb5136ba7f8f659398e10496d74e8ba366da4024fd6a5cf99a81d4858df",
+    "figures.py": "67958079305bd8dc47e12670c23b2dc4306e89ddcc0aa26a8eb35254ae7cb02b",
+    "infer.py": "7c24cf659afa6e482e30b9c68f7deb4fb8b4d3eb0760c633433a8165418867fb",
+    "inspect_bank.py": "1ec9d28923610fbf4428adddd922930dfcab5388c9c21c2f65429c0122251b35",
+    "movie.py": "6dcef0307eae660dfebc022ce230e1675976c9e9c57564e54f1db87f7ec58a35",
+    "network.py": "b74a9afa620117f95293fbe3867211e88813bb52ec08cea107cbf6893dd2625f",
+    "simulate.py": "875ba7bf108bac9d7c1575ae88b4eb7a745a2f11121b9661f5fda35b00e2b866",
+    "synthetic_view.py": "23cba7ba9bd48c37ca1d916fd75c680510686f060f355023affd28752bb9cf80",
+    "train_background.py": "bbdc594872c5a338ffeb117ab66daa45af74448acb309862b4c60af1488c113d",
+    "train_intensity.py": "1cb67cc3a051174446cb1c60780ee65d00e81e6c7e9602b69cf602a77cb5a2db",
+    "train_orientation.py": "7c2cfa769c851492f31352647550105b5659517d3d5b491b675a09ae5d41535f",
+    "train_strain.py": "1538b67003ea4105a7e4dda3452a8b4c91f80e2c319dd27cbbeaba96753face4",
+    "train_topology.py": "65c81e68263b8af8c49f94d5f7d877361112f962f82e80cb4d2563a61b2e35cd",
+    "validation.py": "1c14a6373f925131b9e362fbcc4443e742c8f2d8868d82cc35ee884677e170a7"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "Complete paper-mode CPU training and inference",
+  "executed_notebook_sha256": "eb66e70af90722303e52f96ff478c6fb3004c7b5f67c61d90fa62ba81053130f",
+  "runnable_notebook_sha256": "3baa10fd204c0dae0e6f29c061379e6937b0dd28a87979f59c9e2c2d91f1a504",
+  "supplied_notebook_sha256": "a6a7d3231fb65fce767024b0ce04a7f704e42a205847b7697446ea6f35e00190",
+  "executed_code_cells": 28,
+  "saved_outputs": 104,
+  "frames": 670,
+  "stacks": 10,
+  "archive_md5": "0e3b583609f16feeb6154878620f220e",
+  "model_sha256": "205ad7ca5ae79753644077ee9b9b5849100e878352e7719ec12b3b44904a1306",
+  "versions": {
+    "torch": "2.15.0+cpu",
+    "numpy": "2.4.0",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "PIL": "12.0.0",
+    "matplotlib": "3.10.8",
+    "python": "3.13.7"
+  },
+  "manuscript_checks": {
+    "overlay_model_accuracy_pct": 75,
+    "overlay_baseline_accuracy_pct": 34,
+    "stack_13_hex_pct_first_last": [
+      72.4,
+      38.0
+    ],
+    "stack_13_vacuum_pct_first_last": [
+      5.6,
+      27.8
+    ],
+    "stack_13_pair_pct_first_peak_last": [
+      4.7,
+      13.2,
+      8.5
+    ],
+    "stack_13_pair_peak_frame": 27,
+    "frame_24_ring_centers": 653
+  }
+}

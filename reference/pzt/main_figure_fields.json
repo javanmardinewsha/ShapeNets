@@ -1,0 +1,8 @@
+{
+  "main_figure_5": {
+    "Field A": "R0023",
+    "Field B": "A0569"
+  },
+  "additional_raw_control": "R0643",
+  "note": "The early replay record used Field A/B/C aliases for R0643/A0569/R0023 respectively. Review IDs, hashes and numerical values are authoritative; this map records the final figure selection."
+}

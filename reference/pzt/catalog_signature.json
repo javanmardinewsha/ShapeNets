@@ -1,0 +1,13 @@
+{
+  "manifest_sha256": "089b244c2673d54347d4d6377aa4c026de45cfe44fd0c1e0f41888fe0a3a70b6",
+  "checkpoint_sha256": "20d7984c8f85077e66bcbe5c20747da0d9f32e926da503f76ffae533c68ff0e5",
+  "model_source_sha256": "24d83be40be877e9ba91efa5324138cd591e5bdb81620bbcc38208b2bb2e179b",
+  "workflow_source_sha256": "2fd0b7ba56e8d51cbe3cbaddfdb967d24574fba24de42a5aa19213d6a1a3221b",
+  "triangle_threshold": 0.6,
+  "python": "3.13.1",
+  "pytorch": "2.9.1+cpu",
+  "numpy": "2.2.1",
+  "pandas": "3.0.0",
+  "scipy": "1.16.3",
+  "scikit_image": "0.25.2"
+}

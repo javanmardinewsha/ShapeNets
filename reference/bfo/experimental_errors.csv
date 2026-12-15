@@ -1,0 +1,9 @@
+Metric,"87 mean
+pm","153 mean
+pm",Reduction,"Images
+improved"
+Px RMSE,15.943,15.192,4.7%,11/14
+Py RMSE,15.913,15.342,3.6%,9/14
+Half-v amplitude MAE,2.593,1.789,31.0%,14/14
+Quarter+ amplitude MAE,1.816,1.436,20.9%,11/14
+Quarter− amplitude MAE,1.930,1.482,23.2%,12/14

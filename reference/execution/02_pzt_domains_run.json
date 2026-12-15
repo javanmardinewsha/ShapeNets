@@ -1,0 +1,11 @@
+{
+  "notebook": "notebooks\\02_pzt_domains.ipynb",
+  "status": "passed",
+  "seconds": 158.81283489999987,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_prefix": "C:\\Users\\behba\\.codex\\tmp\\shapenets-v4-env",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "source_sha256": "8686e23ac9fdccdf389ca96be4a0e76879d4fd73c3b2783dbafb0e2a858e60db",
+  "smoke_steps": "0",
+  "errors": []
+}

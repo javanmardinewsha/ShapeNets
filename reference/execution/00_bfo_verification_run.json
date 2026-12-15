@@ -1,0 +1,11 @@
+{
+  "notebook": "notebooks\\00_bfo_verification.ipynb",
+  "status": "passed",
+  "seconds": 22.94964980000077,
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_prefix": "C:\\Users\\behba\\.codex\\tmp\\shapenets-v4-env",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "source_sha256": "78f849276f61fa2b590b33cb1ca971ce18d10f227f4ad21bd7952c6d05fcd8ab",
+  "smoke_steps": "0",
+  "errors": []
+}

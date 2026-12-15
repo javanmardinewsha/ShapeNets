@@ -1,0 +1,31 @@
+{
+  "true_particles": 216,
+  "predicted_components": 199,
+  "matched_particles": 195,
+  "correct_shapes_among_matched": 194,
+  "detection_recall": 0.9027777777777778,
+  "detection_precision": 0.9798994974874372,
+  "shape_accuracy_among_matches": 0.9948717948717949,
+  "length_mae_px_on_correct_matches": 1.1709748867460283,
+  "width_mae_px_on_correct_matches": 1.114074651254555,
+  "aspect_ratio_mae_on_correct_matches": 0.15126649989435736,
+  "square_angle_mae_deg_on_correct_matches": 1.8563115896417224,
+  "rectangle_angle_mae_deg_on_correct_matches": 2.338165006655756,
+  "geometry_sample_count": 194,
+  "per_class": {
+    "circle": {
+      "true": 72,
+      "correct_matched": 65
+    },
+    "square": {
+      "true": 72,
+      "correct_matched": 66
+    },
+    "rectangle": {
+      "true": 72,
+      "correct_matched": 63
+    }
+  },
+  "selected_epoch": 30,
+  "torch": "2.9.1+cpu"
+}

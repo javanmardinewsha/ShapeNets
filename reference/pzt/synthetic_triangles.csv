@@ -1,0 +1,97 @@
+seed,scenario,stress,reference,reference_side_cv,detected_shape,predicted_side_cv,context_cue,iou,tp,fp,fn,triangle_dice
+20000,junction,False,near-equilateral,1.232024388754888e-16,near-equilateral,0.037850267341551176,mixed orientations,0.7634854771784232,1,0,0,0.8123667377398721
+20001,termination,False,asymmetric,0.23256036926897583,asymmetric,0.2503008831141077,unresolved,0.5129032258064516,1,0,0,0.6465256797583081
+20002,isolated,False,near-equilateral,1.4266775473441163e-16,near-equilateral,0.028621197623754206,unresolved,0.6629370629370629,1,0,0,0.7937915742793792
+20003,crossed_context,False,near-equilateral,1.5162994281890027e-16,near-equilateral,0.06302592453378539,mixed orientations,0.7444168734491315,1,0,0,0.7510638297872341
+20004,stripe_only,False,no triangle,,,,,,0,0,0,
+20005,blank,False,no triangle,,,,,,0,0,0,
+20006,shape_decoy,False,no triangle,,,,,,0,0,0,
+20007,stripe_patch,False,no triangle,,,,,,0,0,0,
+20008,junction,False,near-equilateral,9.886241214612701e-17,near-equilateral,0.08444858132359616,mixed orientations,0.7005347593582888,1,0,0,0.7916666666666666
+20009,termination,False,asymmetric,0.23256036926897583,intermediate,0.1336412327175137,stripe termination cue,0.6168831168831169,1,0,0,0.7417218543046358
+20010,isolated,False,asymmetric,0.2325603692689759,,,,,0,1,1,0.6046511627906976
+20011,crossed_context,False,asymmetric,0.232560369268976,,,,,0,0,1,0.4793028322440087
+20012,stripe_only,False,no triangle,,,,,,0,0,0,
+20013,blank,False,no triangle,,,,,,0,0,0,
+20014,shape_decoy,False,no triangle,,,,,,0,0,0,
+20015,stripe_patch,False,no triangle,,,,,,0,0,0,
+20016,junction,True,near-equilateral,2.115280974125339e-16,,,,,0,1,1,0.12138728323699421
+20017,termination,True,asymmetric,0.2325603692689758,,,,,0,1,1,0.6965986394557823
+20018,isolated,True,near-equilateral,7.762283802977543e-17,near-equilateral,0.015234611349740886,unresolved,0.6253968253968254,1,0,0,0.7314662273476112
+20019,crossed_context,True,near-equilateral,1.6888942857809227e-16,near-equilateral,0.03810862579441112,unresolved,0.777972027972028,1,0,0,0.8661275831087152
+20020,stripe_only,True,no triangle,,,,,,0,0,0,
+20021,blank,True,no triangle,,,,,,0,0,0,
+20022,shape_decoy,True,no triangle,,,,,,0,0,0,
+20023,stripe_patch,True,no triangle,,,,,,0,0,0,
+20024,junction,True,near-equilateral,1.4979818446500395e-16,near-equilateral,0.03963334512269335,mixed orientations,0.6412213740458015,1,0,0,0.8372881355932204
+20025,termination,True,asymmetric,0.232560369268976,,,,,0,0,1,0.5969387755102041
+20026,isolated,True,asymmetric,0.23256036926897602,,,,,0,0,1,0.6727941176470589
+20027,crossed_context,True,asymmetric,0.2325603692689759,,,,,0,1,1,0.5314401622718052
+20028,stripe_only,True,no triangle,,,,,,0,0,0,
+20029,blank,True,no triangle,,,,,,0,0,0,
+20030,shape_decoy,True,no triangle,,,,,,0,0,0,
+20031,stripe_patch,True,no triangle,,,,,,0,0,0,
+20032,junction,False,near-equilateral,1.0682822368038364e-16,near-equilateral,0.03916655227797996,mixed orientations,0.808199121522694,1,0,0,0.8336871903750884
+20033,termination,False,asymmetric,0.23256036926897572,,,,,0,0,1,0.5973333333333334
+20034,isolated,False,near-equilateral,1.6735910537401602e-16,near-equilateral,0.05211964127481881,unresolved,0.6953846153846154,1,0,0,0.8328611898016998
+20035,crossed_context,False,near-equilateral,1.5783786031877794e-16,near-equilateral,0.026604717038370102,unresolved,0.821826280623608,1,0,0,0.8177339901477833
+20036,stripe_only,False,no triangle,,,,,,0,0,0,
+20037,blank,False,no triangle,,,,,,0,0,0,
+20038,shape_decoy,False,no triangle,,,,,,0,0,0,
+20039,stripe_patch,False,no triangle,,,,,,0,0,0,
+20040,junction,False,near-equilateral,1.7005491527385274e-16,near-equilateral,0.03032258348070679,mixed orientations,0.9278996865203761,1,0,0,0.7849462365591398
+20041,termination,False,asymmetric,0.23256036926897575,,,,,0,0,1,0.5933333333333334
+20042,isolated,False,asymmetric,0.2325603692689758,asymmetric,0.2598151921760878,unresolved,0.8333333333333334,1,0,0,0.7621621621621621
+20043,crossed_context,False,asymmetric,0.23256036926897583,,,,,0,0,1,0.727802037845706
+20044,stripe_only,False,no triangle,,,,,,0,0,0,
+20045,blank,False,no triangle,,,,,,0,0,0,
+20046,shape_decoy,False,no triangle,,,,,,0,0,0,
+20047,stripe_patch,False,no triangle,,,,,,0,0,0,
+20048,junction,True,near-equilateral,1.0343016069014246e-16,asymmetric,0.16596381638813124,unresolved,0.5257731958762887,1,0,0,0.6192703461178671
+20049,termination,True,asymmetric,0.23256036926897583,,,,,0,0,1,0.5284974093264249
+20050,isolated,True,near-equilateral,2.1793477351756219e-16,near-equilateral,0.07233728859368804,unresolved,0.6009070294784581,1,0,0,0.7673913043478261
+20051,crossed_context,True,near-equilateral,1.58818564427137e-16,near-equilateral,0.019521352728279606,mixed orientations,0.8093587521663779,1,0,0,0.8576158940397351
+20052,stripe_only,True,no triangle,,,,,,0,0,0,
+20053,blank,True,no triangle,,,,,,0,0,0,
+20054,shape_decoy,True,no triangle,,,,,,0,0,0,
+20055,stripe_patch,True,no triangle,,,,,,0,0,0,
+20056,junction,True,near-equilateral,2.906205675318158e-16,,,,,0,1,1,0.7155963302752294
+20057,termination,True,asymmetric,0.23256036926897594,,,,,0,0,1,0.5506072874493927
+20058,isolated,True,asymmetric,0.23256036926897572,asymmetric,0.2363107846742643,coherent stripe context,0.6484375,1,0,0,0.775
+20059,crossed_context,True,asymmetric,0.2325603692689759,asymmetric,0.18056872593264237,mixed orientations,0.6827586206896552,1,0,0,0.7762237762237763
+20060,stripe_only,True,no triangle,,,,,,0,0,0,
+20061,blank,True,no triangle,,,,,,0,0,0,
+20062,shape_decoy,True,no triangle,,,,,,0,0,0,
+20063,stripe_patch,True,no triangle,,,,,,0,0,0,
+20064,junction,False,near-equilateral,1.9522858119206626e-16,near-equilateral,0.0158713194252339,mixed orientations,0.8925476603119584,1,0,0,0.8308418568056648
+20065,termination,False,asymmetric,0.23256036926897583,asymmetric,0.2103608118177291,stripe termination cue,0.7919463087248322,1,0,0,0.6982248520710059
+20066,isolated,False,near-equilateral,2.3890898527880253e-16,near-equilateral,0.04312051890875921,unresolved,0.638671875,1,0,0,0.7732181425485961
+20067,crossed_context,False,near-equilateral,1.6070063486440222e-16,near-equilateral,0.06907778040397897,mixed orientations,0.6805555555555556,1,0,0,0.7952871870397643
+20068,stripe_only,False,no triangle,,,,,,0,0,0,
+20069,blank,False,no triangle,,,,,,0,0,0,
+20070,shape_decoy,False,no triangle,,,,,,0,0,0,
+20071,stripe_patch,False,no triangle,,,,,,0,0,0,
+20072,junction,False,near-equilateral,2.0996835391885155e-16,near-equilateral,0.07484653073973149,mixed orientations,0.7061855670103093,1,0,0,0.7990487514863258
+20073,termination,False,asymmetric,0.2325603692689759,asymmetric,0.15075929741289243,stripe termination cue,0.6657608695652174,1,0,0,0.7250341997264022
+20074,isolated,False,asymmetric,0.232560369268976,asymmetric,0.18385076105346015,coherent stripe context,0.6528925619834711,1,0,0,0.6912065439672802
+20075,crossed_context,False,asymmetric,0.23256036926897597,,,,,0,0,1,0.6666666666666666
+20076,stripe_only,False,no triangle,,,,,,0,0,0,
+20077,blank,False,no triangle,,,,,,0,0,0,
+20078,shape_decoy,False,no triangle,,,,,,0,0,0,
+20079,stripe_patch,False,no triangle,,,,,,0,0,0,
+20080,junction,True,near-equilateral,1.2010280323810602e-16,,,,,0,1,1,0.6319526627218935
+20081,termination,True,asymmetric,0.23256036926897608,near-equilateral,0.035081729722504444,unresolved,0.5525291828793775,1,0,0,0.7264150943396226
+20082,isolated,True,near-equilateral,1.455969136692976e-16,near-equilateral,0.033280773914470096,coherent stripe context,0.55,1,0,0,0.8197343453510436
+20083,crossed_context,True,near-equilateral,2.0121780699157165e-16,near-equilateral,0.07820514422834535,mixed orientations,0.6428571428571429,1,0,0,0.7565084226646248
+20084,stripe_only,True,no triangle,,,,,,0,0,0,
+20085,blank,True,no triangle,,,,,,0,0,0,
+20086,shape_decoy,True,no triangle,,,,,,0,0,0,
+20087,stripe_patch,True,no triangle,,,,,,0,0,0,
+20088,junction,True,near-equilateral,1.7159182516667653e-16,,,,,0,0,1,0.5875952121871599
+20089,termination,True,asymmetric,0.2325603692689759,asymmetric,0.15418904528545072,unresolved,0.7575757575757576,1,0,0,0.8316831683168316
+20090,isolated,True,asymmetric,0.23256036926897597,asymmetric,0.1945450665867373,unresolved,0.5609756097560976,1,0,0,0.8014705882352942
+20091,crossed_context,True,asymmetric,0.23256036926897597,,,,,0,1,1,0.10975609756097561
+20092,stripe_only,True,no triangle,,,,,,0,0,0,
+20093,blank,True,no triangle,,,,,,0,0,0,
+20094,shape_decoy,True,no triangle,,,,,,0,0,0,
+20095,stripe_patch,True,no triangle,,,,,,0,0,0,
