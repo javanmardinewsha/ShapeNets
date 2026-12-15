@@ -19,3 +19,7 @@ The notebook uses the public [graphene archive at Zenodo](https://zenodo.org/rec
 The notebook writes modules to `graphene_shapenet/code/` and outputs to `graphene_shapenet/paper/` or `graphene_shapenet/smoke/`. The output includes sampling and training records, filter parameters, synthetic metrics, shuffled-frame controls, case maps and figures. The `run_notebook.py` helper supports noninteractive execution with an explicit workspace and archive path. A rerun can produce different fitted weights and predictions on different CPU or GPU environments. The V6 manuscript numbers refer to the archived analysis; compare a new execution to them before replacing its figures.
 
 `initial_graphene_bank.npz` contains the 54 initial 19 × 19 sampled kernels and their vertex and midpoint coordinates. These were generated using the original kernel factory at zero parameter perturbation. They illustrate filter construction; they are not a trained checkpoint.
+
+## Verified paper run
+
+The five models were trained on CPU in Python 3.13.7 and PyTorch 2.15.0+cpu. The full notebook then checked the stage fingerprints and used those weights. All 28 code cells ran, including inference on 670 frames from ten stacks and both figure exports. The 75% versus 34% overlay comparison, the stack 13 area fractions and pair peak at frame 27, and the 653 centers reconstructed in frame 24 match V6 at its reported precision. The quoted angle and geometry errors are simulation results. The run record, metrics and checkpoint hash are in the repository's `reference/graphene/` directory.
